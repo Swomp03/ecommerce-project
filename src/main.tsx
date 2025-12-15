@@ -30,13 +30,13 @@ function Navigation() {
 
   return (
     <AppBar position="sticky" sx={{ borderRadius: '0 0 16px 16px', mb: 2 }}>
-      <Toolbar>
+      <Toolbar sx={{ justifyContent: 'center' }}>
         <Tabs
           value={getTabValue()}
           onChange={handleChange}
           textColor="inherit"
           indicatorColor="secondary"
-          sx={{ width: '100%', justifyContent: 'center' }}
+          centered
         >
           <Tab label="Home" />
           <Tab label="Expenses/Revenue" />

@@ -137,8 +137,8 @@ function App() {
   };
 
   return (
-    <Container maxWidth="lg" sx={{ py: 4 }}>
-      <Typography variant="h1" align="center" gutterBottom>
+    <Container maxWidth="lg" sx={{ py: 2 }}>
+      <Typography variant="h3" align="center" gutterBottom marginBottom={2}>
         Ebay Expense Tracker
       </Typography>
 
@@ -154,14 +154,14 @@ function App() {
           {chartData.length > 0 && (
             <Box
               sx={{
-                mb: 4,
-                p: 3,
+                mb: 2,
+                p: 2,
                 borderRadius: 2,
                 backgroundColor: 'background.paper',
                 boxShadow: 3,
               }}
             >
-              <Typography variant="h6" gutterBottom sx={{ mb: 2 }}>
+              <Typography variant="h6" gutterBottom sx={{ mb: 1 }}>
                 Monthly Financial Overview
               </Typography>
               <BarChart
@@ -192,7 +192,7 @@ function App() {
                     color: theme.palette.warning.main,
                   },
                 ]}
-                height={350}
+                height={220}
                 sx={{
                   '& .MuiChartsLegend-root': {
                     fill: theme.palette.text.primary,
@@ -206,8 +206,8 @@ function App() {
             </Box>
           )}
 
-          <Box sx={{ display: 'flex', gap: 3, mb: 4, flexWrap: 'wrap' }}>
-            <Box sx={{ flex: { xs: '1 1 100%', sm: '1 1 calc(50% - 12px)' } }}>
+          <Box sx={{ display: 'flex', gap: 2, mb: 2, flexWrap: 'wrap' }}>
+            <Box sx={{ flex: { xs: '1 1 100%', sm: '1 1 calc(50% - 8px)' } }}>
               <FinancialCard
                 title="Total Expenses"
                 value={totals.shipping + totals.sourcing}
@@ -215,7 +215,7 @@ function App() {
                 variant="expense"
               />
             </Box>
-            <Box sx={{ flex: { xs: '1 1 100%', sm: '1 1 calc(50% - 12px)' } }}>
+            <Box sx={{ flex: { xs: '1 1 100%', sm: '1 1 calc(50% - 8px)' } }}>
               <FinancialCard
                 title="Profit/Loss"
                 value={totals.profit}
@@ -225,9 +225,9 @@ function App() {
             </Box>
           </Box>
 
-          <Box sx={{ display: 'flex', gap: 3, flexWrap: 'wrap' }}>
-            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 16px)' } }}>
-              <Stack spacing={2}>
+          <Box sx={{ display: 'flex', gap: 2, flexWrap: 'wrap' }}>
+            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 11px)' } }}>
+              <Stack spacing={1.5}>
                 <FinancialCard
                   title="Shipping Expenses"
                   value={totals.shipping}
@@ -238,13 +238,14 @@ function App() {
                   variant="contained"
                   fullWidth
                   onClick={() => setShippingDialogOpen(true)}
+                  size="small"
                 >
                   Add Shipping Expense
                 </Button>
               </Stack>
             </Box>
-            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 16px)' } }}>
-              <Stack spacing={2}>
+            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 11px)' } }}>
+              <Stack spacing={1.5}>
                 <FinancialCard
                   title="Sourcing Expenses"
                   value={totals.sourcing}
@@ -255,13 +256,14 @@ function App() {
                   variant="contained"
                   fullWidth
                   onClick={() => setSourcingDialogOpen(true)}
+                  size="small"
                 >
                   Add Sourcing Expense
                 </Button>
               </Stack>
             </Box>
-            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 16px)' } }}>
-              <Stack spacing={2}>
+            <Box sx={{ flex: { xs: '1 1 100%', md: '1 1 calc(33.333% - 11px)' } }}>
+              <Stack spacing={1.5}>
                 <FinancialCard
                   title="Order Revenue"
                   value={totals.revenue}
@@ -272,6 +274,7 @@ function App() {
                   variant="contained"
                   fullWidth
                   onClick={() => setRevenueDialogOpen(true)}
+                  size="small"
                 >
                   Add Order Revenue
                 </Button>

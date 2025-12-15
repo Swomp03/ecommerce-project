@@ -36,22 +36,22 @@ const FinancialCard = ({ title, value, icon, variant }: FinancialCardProps) => {
         flexDirection: 'column',
       }}
     >
-      <CardContent sx={{ flexGrow: 1 }}>
+      <CardContent sx={{ flexGrow: 1, py: 1.5, '&:last-child': { pb: 1.5 } }}>
         <Box
           sx={{
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            mb: 2,
+            mb: 1,
           }}
         >
-          <Typography variant="h6" component="h2" fontWeight={600}>
+          <Typography variant="subtitle1" component="h2" fontWeight={600}>
             {title}
           </Typography>
           <Box sx={{ color: 'text.secondary' }}>{icon}</Box>
         </Box>
         <Typography
-          variant="h4"
+          variant="h5"
           component="div"
           sx={{
             color: getColor(),
